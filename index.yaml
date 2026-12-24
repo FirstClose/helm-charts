@@ -265,6 +265,16 @@ entries:
   fcone:
   - apiVersion: v2
     appVersion: 1.0.22
+    created: "2026-12-24T10:44:39.489969324Z"
+    description: A Helm chart for Kubernetes
+    digest: e079c67b48c00d7d2c1af0185f4fda9397caace79e23a514be10298802ae5218
+    name: fcone
+    type: application
+    urls:
+    - https://github.com/FirstClose/helm-charts/releases/download/fcone-1.1.7/fcone-1.1.7.tgz
+    version: 1.1.7
+  - apiVersion: v2
+    appVersion: 1.0.22
     created: "2026-12-14T12:12:00.196135592Z"
     description: A Helm chart for Kubernetes
     digest: ce113d54a5091fb1b16b9e1955e90bde16a0860c37368c3783792c1aa0c6b9d0
@@ -1680,4 +1690,4 @@ entries:
     urls:
     - https://github.com/FirstClose/helm-charts/releases/download/vite-0.1.0/vite-0.1.0.tgz
     version: 0.1.0
-generated: "2026-12-14T12:12:00.196665783Z"
+generated: "2026-12-24T10:44:39.49021565Z"
