@@ -37,6 +37,9 @@ serviceAccount:
 
 podAnnotations: {}
 
+# Extra pod labels, e.g. azure.workload.identity/use: "true" for Workload Identity
+podLabels: {}
+
 podSecurityContext: {}
   # fsGroup: 2000
 
